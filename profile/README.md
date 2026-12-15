@@ -1,6 +1,6 @@
-# Bindát Project – Balochi NLP
+# Bendát Project – Balochi NLP
 
-**Bindát Project** is an open-source initiative dedicated to the digitalization of the **Balochi language** through Natural Language Processing (NLP).  
+**Bendát Project** is an open-source initiative dedicated to the digitalization of the **Balochi language** through Natural Language Processing (NLP).  
 Balochi is spoken by millions across Pakistan, Iran, Afghanistan, and the global diaspora, yet it remains **primarily a spoken language** with limited written resources.  
 Our mission is to change that — by building **linguistic resources, datasets, and AI tools** that bring Balochi into the digital age.  
 
@@ -21,7 +21,7 @@ Our mission is to change that — by building **linguistic resources, datasets, 
 ---
 
 ## ✨ Achievements
-- Established **Bindát Project GitHub Organization**.  
+- Established **Bendát Project GitHub Organization**.  
 - Published the **first open-source Balochi text corpus**.  
 - Active and ongoing contributions from dedicated collaborators.  
 
